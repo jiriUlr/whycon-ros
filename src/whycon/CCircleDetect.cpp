@@ -794,7 +794,7 @@ void CCircleDetect::ambiguityPlain()
 {
     // distance from inner center because it's relatively invariant
     float dist0 = std::sqrt((inner.x - ellipse_centers.u[0]) * (inner.x - ellipse_centers.u[0]) +
-                            (inner.y - ellipse_centers.v[0]) * (inner.y - ellipse_centers.v[1]));
+                            (inner.y - ellipse_centers.v[0]) * (inner.y - ellipse_centers.v[0]));
 
     float dist1 = std::sqrt((inner.x - ellipse_centers.u[1]) * (inner.x - ellipse_centers.u[1]) +
                             (inner.y - ellipse_centers.v[1]) * (inner.y - ellipse_centers.v[1]));
